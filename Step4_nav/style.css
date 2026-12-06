@@ -20,7 +20,7 @@ body {
   margin: 0 auto;
 }
 
-.main-nav,
+/* .main-nav removed from this group: it now has its own rule below */
 .showcase {
   background-color: #CCCCCC;
   width: 100%;
@@ -48,8 +48,9 @@ footer {
 
 /* ---------- Step 4: Nav ---------- */
 
-/* Placed after the shared rule so the white background overrides the gray */
 .main-nav {
+  width: 100%;
+  height: 60px;
   display: flex;
   align-items: center;            /* vertical centering */
   justify-content: space-between; /* horizontal spacing */
